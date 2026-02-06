@@ -1,0 +1,50 @@
+{
+  "exam": {
+    "subject": "Biology I",
+    "unit": "Cell Structure and Function",
+    "totalPoints": 20
+  },
+  "student": {
+    "name": "Avery Chen",
+    "gradeLevel": 10
+  },
+  "rubric": {
+    "guidelines": [
+      "Award partial credit for correct reasoning even if the final term is off.",
+      "Be consistent and transparent about point deductions.",
+      "Use the answer key and do not invent missing steps."
+    ],
+    "questions": [
+      {
+        "id": 1,
+        "prompt": "Name the organelle responsible for ATP production.",
+        "maxPoints": 5,
+        "answerKey": "Mitochondrion"
+      },
+      {
+        "id": 2,
+        "prompt": "Explain the function of the cell membrane.",
+        "maxPoints": 5,
+        "answerKey": "Selective barrier controlling entry/exit of substances"
+      },
+      {
+        "id": 3,
+        "prompt": "Differentiate between prokaryotic and eukaryotic cells.",
+        "maxPoints": 5,
+        "answerKey": "Prokaryotes lack a nucleus; eukaryotes have a nucleus and membrane-bound organelles"
+      },
+      {
+        "id": 4,
+        "prompt": "What is the role of ribosomes?",
+        "maxPoints": 5,
+        "answerKey": "Protein synthesis"
+      }
+    ]
+  },
+  "responses": [
+    { "questionId": 1, "answer": "Mitochondria" },
+    { "questionId": 2, "answer": "Controls what goes in and out of the cell" },
+    { "questionId": 3, "answer": "Prokaryotes have no nucleus, eukaryotes do" },
+    { "questionId": 4, "answer": "Makes proteins" }
+  ]
+}

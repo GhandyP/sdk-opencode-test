@@ -1,0 +1,16 @@
+{
+  "name": "sdk-opencode-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@opencode-ai/sdk": "^1.1.41"
+  }
+}

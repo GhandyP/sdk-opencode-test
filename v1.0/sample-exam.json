@@ -1,0 +1,51 @@
+{
+  "exam": {
+    "subject": "World History",
+    "totalPoints": 15
+  },
+  "student": {
+    "name": "Avery Patel",
+    "gradeLevel": 11
+  },
+  "rubric": {
+    "guidelines": [
+      "Use evidence from the response; do not infer missing facts.",
+      "Award partial credit for correct concepts even with weak examples.",
+      "Clarity and accuracy matter more than length."
+    ],
+    "questions": [
+      {
+        "id": 1,
+        "prompt": "Identify two causes of World War I.",
+        "maxPoints": 5,
+        "answerKey": "Militarism, alliances, imperialism, nationalism (any two with brief explanation)."
+      },
+      {
+        "id": 2,
+        "prompt": "Explain one consequence of the Treaty of Versailles.",
+        "maxPoints": 5,
+        "answerKey": "Harsh reparations on Germany, territorial losses, or political instability leading to resentment."
+      },
+      {
+        "id": 3,
+        "prompt": "Describe the main idea of the Marshall Plan.",
+        "maxPoints": 5,
+        "answerKey": "US economic aid to rebuild Europe after WWII to stabilize economies and limit communist influence."
+      }
+    ]
+  },
+  "responses": [
+    {
+      "questionId": 1,
+      "answer": "Nationalism and alliances. Countries had strong pride and made agreements to fight together."
+    },
+    {
+      "questionId": 2,
+      "answer": "Germany had to pay a lot of money, which hurt their economy and made people angry."
+    },
+    {
+      "questionId": 3,
+      "answer": "The US sent money to help Europe rebuild after the war to keep it stable."
+    }
+  ]
+}

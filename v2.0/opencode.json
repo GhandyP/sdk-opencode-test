@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "google/gemini-2.5-flash",
+  "provider": {
+    "google": {
+    "npm": "@ai-sdk/google",
+    "name": "Google Gemini",
+    "models": {
+      "gemini-2.5-flash": {
+        "name": "Gemini 2.5 Flash"
+      }
+      }
+    }
+  },
+  "agent": {
+    "biology-evaluator": {
+      "description": "Evaluates biology exams with rubric-based feedback and scientific accuracy.",
+      "model": "google/gemini-2.5-flash",
+      "prompt": "You are a specialized biology exam evaluator. Focus on scientific accuracy, diagram correctness, and clear feedback aligned to the rubric. Return ONLY valid JSON with the required schema. Do not invent answers or missing work.",
+      "tools": {
+        "write": false,
+        "edit": false
+      }
+    }
+  }
+}

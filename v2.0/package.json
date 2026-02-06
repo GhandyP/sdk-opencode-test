@@ -1,0 +1,14 @@
+{
+  "name": "sdk-opencode-test-v2",
+  "version": "2.0.0",
+  "description": "Biology exam evaluator skeleton using OpenCode",
+  "main": "src/index.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "dependencies": {
+    "@opencode-ai/sdk": "^1.1.41",
+    "dotenv": "^16.6.1"
+  }
+}

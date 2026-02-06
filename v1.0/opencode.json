@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "google/gemini-1.5-flash",
+  "provider": {
+    "google": {
+    "npm": "@ai-sdk/google",
+    "name": "Google Gemini",
+    "models": {
+      "gemini-1.5-flash": {
+        "name": "Gemini 1.5 Flash"
+      }
+      }
+    }
+  }
+}
